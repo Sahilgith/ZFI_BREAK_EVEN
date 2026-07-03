@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition'
+define service ZSD_BREAK_EVEN {
+  expose ZC_MAIN_BE;
+}

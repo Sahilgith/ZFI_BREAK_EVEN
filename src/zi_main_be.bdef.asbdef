@@ -1,0 +1,23 @@
+managed implementation in class zbp_i_main_be unique;
+strict ( 2 );
+
+define behavior for ZI_MAIN_BE alias zi_main_doc
+with unmanaged save
+lock master
+authorization master ( instance )
+
+{
+
+
+ action ( features : instance ) ZPRINT parameter ZI_POSTDATE_PARAM  result [1] $self;
+    action ( features : instance ) ZSENDMAIL result [1] $self;
+  update;
+  field ( readonly ) CompanyCode;
+
+  mapping for zdb_break_even_n {
+  CompanyCode = companycode;
+  base64 = base64;
+  send_mail = send_mail;
+  pdf_ind = pdf_ind;
+  }
+}

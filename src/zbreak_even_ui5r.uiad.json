@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "YBE"
+  },
+  "ui5AppDetails": {
+    "appId": "zbreakeven"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_FB6B3B8EBEE46BA0D194263638902E947E807EAD_TM",
+    "semanticObject": "zbreak_even",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_FB6B3B8EBEE46BA0D194263638902E947E807EAD_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "YBE",
+        "icon": "sap-icon://compare"
+      }
+    }
+  ]
+}

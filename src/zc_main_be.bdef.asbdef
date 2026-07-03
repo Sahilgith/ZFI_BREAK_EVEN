@@ -1,0 +1,10 @@
+projection;
+strict ( 2 );
+
+define behavior for ZC_MAIN_BE alias zi_main_doc
+{
+  use update;
+
+  use action ZPRINT;
+    use action ZSENDMAIL;
+}
